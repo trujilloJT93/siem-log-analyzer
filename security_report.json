@@ -1,0 +1,16 @@
+[
+    {
+        "timestamp": "2026-08-08T14:06:07.608295",
+        "severity": "HIGH",
+        "ip_origen": "192.168.1.100",
+        "event_type": "Brute Force Attack Detected",
+        "total_failed_attempts": 4,
+        "targeted_users": [
+            "admin",
+            "root",
+            "dev"
+        ],
+        "iso_27001_control": "A.8.16 - Monitoreo de actividades",
+        "action_recommended": "Bloquear IP mediante iptables / fail2ban"
+    }
+]
